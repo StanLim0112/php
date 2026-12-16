@@ -65,4 +65,3 @@ $durationMinutes = 30;
 
 - Line named by the parse error: Line 4 (`$durationMinutes = 30;`)
 - Why PHP does not name line 3: Line 3 is missing a semicolon (`;`) at the end of the statement, so PHP keeps reading onto line 4 and reports the unexpected variable `$durationMinutes` there instead
-
